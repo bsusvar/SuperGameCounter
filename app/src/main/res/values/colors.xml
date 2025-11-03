@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="level_low">#F44336</color>
+    <color name="level_medium">#FF9800</color>
+    <color name="level_high">#388E3C</color>
+</resources>

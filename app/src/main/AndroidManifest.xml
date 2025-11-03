@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyFirstCompose">
+        <activity
+            android:name=".EndGameActivity"
+            android:exported="false"
+            android:label="@string/title_activity_end_game"
+            android:theme="@style/Theme.MyFirstCompose" />
+        <activity
+            android:name=".LauncherActivity"
+            android:exported="true"
+            android:label="@string/title_activity_launcher"
+            android:theme="@style/Theme.MyFirstCompose">
+            <intent-filter>
+
+                <!--
+                 La activity es la que se va a ejecutar cuando se ejecute la aplicación.
+                 También cambiar el exported a TRUE y el anterior a FALSE
+                -->
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MyFirstCompose" />
+    </application>
+
+</manifest>
